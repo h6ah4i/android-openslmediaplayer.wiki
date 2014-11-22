@@ -1,0 +1,2902 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="2104.7244"
+   height="1488.189"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.48.4 r9939"
+   sodipodi:docname="system_block_diagram.svg">
+  <defs
+     id="defs4">
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient4797">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop4799" />
+      <stop
+         style="stop-color:#000000;stop-opacity:0;"
+         offset="1"
+         id="stop4801" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4797"
+       id="linearGradient4830"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,1.000026,0,19.99188)"
+       x1="1040"
+       y1="292.36215"
+       x2="1040"
+       y2="307.36227" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4797"
+       id="linearGradient4832"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,-1.0001652,0,584.7759)"
+       x1="1040"
+       y1="292.36215"
+       x2="1040"
+       y2="307.36298" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#000000"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="2"
+     inkscape:cx="697.10508"
+     inkscape:cy="647.80254"
+     inkscape:document-units="px"
+     inkscape:current-layer="g6526"
+     showgrid="false"
+     inkscape:window-width="1855"
+     inkscape:window-height="1056"
+     inkscape:window-x="65"
+     inkscape:window-y="24"
+     inkscape:window-maximized="1"
+     inkscape:object-nodes="true">
+    <inkscape:grid
+       type="xygrid"
+       id="grid2985"
+       empspacing="5"
+       visible="true"
+       enabled="true"
+       snapvisiblegridlinesonly="true" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,435.82682)">
+    <text
+       sodipodi:linespacing="125%"
+       id="text3122"
+       y="-157.63783"
+       x="990"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       xml:space="preserve"><tspan
+         y="-157.63783"
+         x="990"
+         id="tspan3124"
+         sodipodi:role="line" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       x="340"
+       y="952.36218"
+       id="text3130"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3132"
+         x="340"
+         y="952.36218" /></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text3158"
+       y="182.36218"
+       x="1890"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       xml:space="preserve"><tspan
+         y="182.36218"
+         x="1890"
+         id="tspan3160"
+         sodipodi:role="line" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:9px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto"
+       x="956.12244"
+       y="103.86243"
+       id="text3174"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3176"
+         x="956.12244"
+         y="103.86243" /></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text3026"
+       y="862.36218"
+       x="58"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       xml:space="preserve"><tspan
+         y="862.36218"
+         x="58"
+         id="tspan3028"
+         sodipodi:role="line" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       x="58"
+       y="882.36218"
+       id="text3030"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3032"
+         x="58"
+         y="882.36218" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       x="58"
+       y="902.36206"
+       id="text3046"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3048"
+         x="58"
+         y="902.36206" /></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text3050"
+       y="922.36206"
+       x="58"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       xml:space="preserve"><tspan
+         y="922.36206"
+         x="58"
+         id="tspan3052"
+         sodipodi:role="line" /></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text3010"
+       y="962.36212"
+       x="58"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       xml:space="preserve"><tspan
+         y="962.36212"
+         x="58"
+         id="tspan3012"
+         sodipodi:role="line" /></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text3034"
+       y="942.36212"
+       x="58"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       xml:space="preserve"><tspan
+         y="942.36212"
+         x="58"
+         id="tspan3036"
+         sodipodi:role="line" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       x="60"
+       y="992.36218"
+       id="text3018"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3020"
+         x="60"
+         y="992.36218" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       x="60"
+       y="1012.3622"
+       id="text3038"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3040"
+         x="60"
+         y="1012.3622" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       x="340"
+       y="932.36218"
+       id="text4101"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4103"
+         x="340"
+         y="932.36218" /></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text4105"
+       y="972.36218"
+       x="340"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       xml:space="preserve"><tspan
+         y="972.36218"
+         x="340"
+         id="tspan4107"
+         sodipodi:role="line" /></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text4109"
+       y="812.36218"
+       x="340"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       xml:space="preserve"><tspan
+         y="812.36218"
+         x="340"
+         id="tspan4111"
+         sodipodi:role="line" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+       x="340"
+       y="832.36218"
+       id="text4113"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4115"
+         x="340"
+         y="832.36218" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:9px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto"
+       x="602.01489"
+       y="571.02252"
+       id="text4183"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4185"
+         x="602.01489"
+         y="571.02252" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:9px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto"
+       x="746.68896"
+       y="566.35565"
+       id="text4217"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4219"
+         x="746.68896"
+         y="566.35565"></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:9px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto"
+       x="1031.3701"
+       y="545.68793"
+       id="text4221"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4223"
+         x="1031.3701"
+         y="545.68793"></tspan></text>
+    <g
+       id="g6526">
+      <g
+         transform="translate(140,-60)"
+         id="g5792">
+        <g
+           id="g5764">
+          <rect
+             ry="9.9999781"
+             rx="9.9999781"
+             y="-247.63785"
+             x="1120"
+             height="520"
+             width="140"
+             id="rect3196"
+             style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          <text
+             xml:space="preserve"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             x="1130"
+             y="-227.63785"
+             id="text3082"
+             sodipodi:linespacing="125%"><tspan
+               sodipodi:role="line"
+               id="tspan3084"
+               x="1130"
+               y="-227.63785">AudioMixer</tspan></text>
+        </g>
+        <g
+           id="g5759">
+          <rect
+             ry="10"
+             rx="10"
+             y="-217.63786"
+             x="1140"
+             height="480"
+             width="110"
+             id="rect4514"
+             style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          <text
+             sodipodi:linespacing="125%"
+             id="text4516"
+             y="-197.63786"
+             x="1150"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             xml:space="preserve"><tspan
+               y="-197.63786"
+               x="1150"
+               id="tspan4518"
+               sodipodi:role="line">MixingUnit</tspan></text>
+        </g>
+      </g>
+      <path
+         style="fill:none;stroke:#666666;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:4, 4;stroke-dashoffset:0;marker-start:none"
+         d="m 1620,132.36214 0,240 -280,0 0,105 -30,0"
+         id="path5345"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="ccccc" />
+      <g
+         transform="translate(140,-60)"
+         id="g5897">
+        <g
+           id="g5892">
+          <rect
+             style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             id="rect3190"
+             width="520"
+             height="349.99997"
+             x="360"
+             y="-247.63794"
+             rx="9.9999781"
+             ry="11.176445" />
+          <text
+             xml:space="preserve"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             x="370"
+             y="-227.63794"
+             id="text3074"
+             sodipodi:linespacing="125%"><tspan
+               sodipodi:role="line"
+               id="tspan3076"
+               x="370"
+               y="-227.63794">AudioPlayer</tspan></text>
+        </g>
+        <g
+           id="g5857">
+          <rect
+             ry="10"
+             rx="10"
+             y="-217.63791"
+             x="380"
+             height="209.99997"
+             width="490"
+             id="rect3186"
+             style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          <text
+             sodipodi:linespacing="125%"
+             id="text3078"
+             y="-197.63785"
+             x="400"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             xml:space="preserve"><tspan
+               y="-197.63785"
+               x="400"
+               id="tspan3080"
+               sodipodi:role="line">AudioSource</tspan></text>
+        </g>
+        <g
+           id="g5812">
+          <rect
+             style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             id="rect4298"
+             width="120"
+             height="100.00008"
+             x="740"
+             y="-187.63794"
+             rx="10"
+             ry="10" />
+          <text
+             xml:space="preserve"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             x="750"
+             y="-167.63794"
+             id="text3138"
+             sodipodi:linespacing="125%"><tspan
+               sodipodi:role="line"
+               id="tspan3140"
+               x="750"
+               y="-167.63794">AudioDataAdapter</tspan></text>
+        </g>
+        <text
+           sodipodi:linespacing="125%"
+           id="text3178"
+           y="72.362083"
+           x="615.04297"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="72.362083"
+             x="615.04297"
+             id="tspan3180"
+             sodipodi:role="line">...</tspan></text>
+        <g
+           id="g5837">
+          <g
+             id="g5832">
+            <rect
+               ry="10"
+               rx="10"
+               y="-187.63794"
+               x="410"
+               height="170"
+               width="220"
+               id="rect3987"
+               style="color:#000000;fill:#d45500;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+            <text
+               sodipodi:linespacing="125%"
+               id="text3983"
+               y="-167.63794"
+               x="420"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               xml:space="preserve"><tspan
+                 y="-167.63794"
+                 x="420"
+                 id="tspan3985"
+                 sodipodi:role="line">AudioPlayer</tspan></text>
+          </g>
+          <g
+             id="g5817">
+            <rect
+               ry="10"
+               rx="10"
+               y="-157.63794"
+               x="430"
+               height="130"
+               width="190"
+               id="rect4296"
+               style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+            <text
+               xml:space="preserve"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               x="440"
+               y="-117.63795"
+               id="text3993"
+               sodipodi:linespacing="125%"><tspan
+                 sodipodi:role="line"
+                 id="tspan3995"
+                 x="440"
+                 y="-117.63795">SLPlayItf</tspan></text>
+            <text
+               sodipodi:linespacing="125%"
+               id="text3997"
+               y="-97.637947"
+               x="440"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               xml:space="preserve"><tspan
+                 y="-97.637947"
+                 x="440"
+                 id="tspan3999"
+                 sodipodi:role="line">SLSeekItf</tspan></text>
+            <text
+               sodipodi:linespacing="125%"
+               id="text4001"
+               y="-77.637947"
+               x="440"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               xml:space="preserve"><tspan
+                 y="-77.637947"
+                 x="440"
+                 id="tspan4003"
+                 sodipodi:role="line">SLPrefetchStatusItf</tspan></text>
+            <text
+               xml:space="preserve"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               x="440"
+               y="-57.637947"
+               id="text4005"
+               sodipodi:linespacing="125%"><tspan
+                 sodipodi:role="line"
+                 id="tspan4007"
+                 x="440"
+                 y="-57.637947">SLMeadataExtractionItf</tspan></text>
+            <text
+               sodipodi:linespacing="125%"
+               id="text4009"
+               y="-37.637947"
+               x="440"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               xml:space="preserve"><tspan
+                 y="-37.637947"
+                 x="440"
+                 id="tspan4011"
+                 sodipodi:role="line">SLAndroidSimpleBufferQueueItf</tspan></text>
+            <text
+               sodipodi:linespacing="125%"
+               id="text4039"
+               y="-137.63794"
+               x="440"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               xml:space="preserve"><tspan
+                 y="-137.63794"
+                 x="440"
+                 id="tspan4041"
+                 sodipodi:role="line">SLObjectItf</tspan></text>
+          </g>
+        </g>
+        <path
+           style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           d="m 610,12.362041 121.50179,0 0,-9.9999998 L 750,22.362041 l -18.49821,20 0,-10 -121.50179,0 z"
+           id="path4895"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="cccccccc" />
+        <g
+           id="g5887">
+          <rect
+             style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             id="rect4300"
+             width="490"
+             height="39.999969"
+             x="380"
+             y="2.3620839"
+             rx="10"
+             ry="10" />
+          <text
+             xml:space="preserve"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             x="400"
+             y="26.870842"
+             id="text4302"
+             sodipodi:linespacing="125%"><tspan
+               sodipodi:role="line"
+               id="tspan4304"
+               x="400"
+               y="26.870842">AudioSource</tspan></text>
+        </g>
+        <g
+           id="g5882">
+          <rect
+             ry="9.9999962"
+             rx="9.9999962"
+             y="12.362053"
+             x="490"
+             height="19.999992"
+             width="130"
+             id="rect4306"
+             style="color:#000000;fill:#d45500;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          <text
+             sodipodi:linespacing="125%"
+             id="text4308"
+             y="25.652092"
+             x="522.58594"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             xml:space="preserve"><tspan
+               y="25.652092"
+               x="522.58594"
+               id="tspan4310"
+               sodipodi:role="line">AudioPlayer</tspan></text>
+        </g>
+        <g
+           id="g5877">
+          <rect
+             ry="9.9999962"
+             rx="10"
+             y="12.362053"
+             x="740"
+             height="20"
+             width="120"
+             id="rect4312"
+             style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          <text
+             sodipodi:linespacing="125%"
+             id="text4314"
+             y="25.713608"
+             x="750"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             xml:space="preserve"><tspan
+               y="25.713608"
+               x="750"
+               id="tspan4316"
+               sodipodi:role="line">AudioDataAdapter</tspan></text>
+        </g>
+        <g
+           id="g4396"
+           transform="translate(170,-380.0001)">
+          <rect
+             ry="9.9999962"
+             rx="10"
+             y="302.36215"
+             x="470"
+             height="40"
+             width="140"
+             id="rect4338"
+             style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          <text
+             xml:space="preserve"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#343434;fill-opacity:1;fill-rule:nonzero;stroke:none;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             x="486.08398"
+             y="318.60922"
+             id="text4137"
+             sodipodi:linespacing="125%"><tspan
+               id="tspan4375"
+               sodipodi:role="line"
+               x="486.08398"
+               y="318.60922">S16, 1 ch /2 ch,</tspan><tspan
+               sodipodi:role="line"
+               x="486.08398"
+               y="333.60922"
+               id="tspan4637">Various sample rates</tspan></text>
+        </g>
+        <path
+           sodipodi:nodetypes="cccccccc"
+           inkscape:connector-curvature="0"
+           id="path4407"
+           d="m 630,-117.63796 101.50179,0 0,-10 18.49821,20 -18.49821,20.000006 0,-10 -101.50179,0 z"
+           style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      </g>
+      <path
+         sodipodi:nodetypes="cccccccc"
+         inkscape:connector-curvature="0"
+         id="rect3200"
+         d="m 1000,-177.63786 250,0 0,-10 20,20 -20,20 0,-10 -250,0 z"
+         style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <path
+         sodipodi:nodetypes="ccccc"
+         inkscape:connector-curvature="0"
+         id="path4979"
+         d="m 1100,437.36214 -40,10e-6 0,-205.00001 -110,0 0,-20"
+         style="fill:none;stroke:#666666;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:4, 4;stroke-dashoffset:0;marker-start:none" />
+      <g
+         transform="translate(140,-60)"
+         id="g6198">
+        <g
+           id="g6193">
+          <rect
+             ry="7.9286017"
+             rx="10"
+             y="352.36215"
+             x="520"
+             height="80.000084"
+             width="260"
+             id="rect4171"
+             style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          <text
+             xml:space="preserve"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             x="530"
+             y="372.36218"
+             id="text4173"
+             sodipodi:linespacing="125%"><tspan
+               sodipodi:role="line"
+               id="tspan4175"
+               x="530"
+               y="372.36218">VisualizerExtModule</tspan></text>
+        </g>
+        <g
+           id="g6172">
+          <rect
+             style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             id="rect4153"
+             width="230"
+             height="40.000084"
+             x="540"
+             y="382.36212"
+             rx="10"
+             ry="10" />
+          <text
+             xml:space="preserve"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             x="550"
+             y="405.77527"
+             id="text4155"
+             sodipodi:linespacing="125%"><tspan
+               sodipodi:role="line"
+               id="tspan4157"
+               x="550"
+               y="405.77527">VisualizerCapturedAudioDataBuffer</tspan></text>
+        </g>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6162">
+        <g
+           id="g6157">
+          <rect
+             style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             id="rect4879"
+             width="260"
+             height="80.000084"
+             x="520"
+             y="452.36212"
+             rx="10"
+             ry="7.9286017" />
+          <text
+             sodipodi:linespacing="125%"
+             id="text4887"
+             y="472.36218"
+             x="530"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             xml:space="preserve"><tspan
+               y="472.36218"
+               x="530"
+               id="tspan4889"
+               sodipodi:role="line">HQVisualizerExtModule</tspan></text>
+        </g>
+        <g
+           id="g6152">
+          <rect
+             ry="10"
+             rx="10"
+             y="482.36212"
+             x="540"
+             height="40.000084"
+             width="230"
+             id="rect4881"
+             style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          <text
+             sodipodi:linespacing="125%"
+             id="text4883"
+             y="505.77524"
+             x="550"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             xml:space="preserve"><tspan
+               y="505.77524"
+               x="550"
+               id="tspan4885"
+               sodipodi:role="line">HQVisualizerCapturedAudioDataBuffer</tspan></text>
+        </g>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g5961">
+        <rect
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect4257"
+           width="180"
+           height="60"
+           x="700"
+           y="212.36206"
+           rx="9.9999619"
+           ry="9.9999619" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="710"
+           y="232.36206"
+           id="text3134"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan3136"
+             x="710"
+             y="232.36206">PreAmp</tspan></text>
+      </g>
+      <g
+         transform="translate(280,-60)"
+         id="g4948">
+        <path
+           sodipodi:nodetypes="ccccc"
+           inkscape:connector-curvature="0"
+           id="path4917"
+           d="m 640,572.36214 80,0 0,-260 -100,0 0,-40"
+           style="fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+        <path
+           sodipodi:type="star"
+           style="color:#000000;fill:#cccccc;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="path4921"
+           sodipodi:sides="3"
+           sodipodi:cx="1480"
+           sodipodi:cy="633.18896"
+           sodipodi:r1="15"
+           sodipodi:r2="7.5"
+           sodipodi:arg1="-1.5707963"
+           sodipodi:arg2="-0.52359878"
+           inkscape:flatsided="true"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 1480,618.18896 12.9904,22.50001 -25.9808,-1e-5 z"
+           transform="matrix(0.66666663,0,0,0.66666663,-366.66661,-149.76381)"
+           inkscape:transform-center-y="-2.5000014" />
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g5662">
+        <rect
+           ry="9.9999619"
+           rx="9.9999619"
+           y="92.362167"
+           x="1380"
+           height="99.999992"
+           width="170"
+           id="rect4263"
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text3170"
+           y="112.36223"
+           x="1390"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="112.36223"
+             x="1390"
+             id="tspan3172"
+             sodipodi:role="line">HQEqualizer</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g5749">
+        <rect
+           ry="9.9999962"
+           rx="10"
+           y="-127.63785"
+           x="1270"
+           height="29.999992"
+           width="150"
+           id="rect4476"
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text3192"
+           y="-109.28629"
+           x="1293.2646"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="-109.28629"
+             x="1293.2646"
+             id="tspan3194"
+             sodipodi:role="line">AudioSinkDataPipe</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g5720">
+        <g
+           id="g5715">
+          <rect
+             style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             id="rect4121"
+             width="340"
+             height="260.90359"
+             x="1460"
+             y="-247.63786"
+             rx="9.9999781"
+             ry="9.9999781" />
+          <text
+             sodipodi:linespacing="125%"
+             id="text4123"
+             y="-227.63786"
+             x="1470"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             xml:space="preserve"><tspan
+               y="-227.63786"
+               x="1470"
+               id="tspan4125"
+               sodipodi:role="line">AudioSink</tspan></text>
+        </g>
+        <g
+           id="g5691">
+          <g
+             id="g5686">
+            <rect
+               style="color:#000000;fill:#d45500;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+               id="rect4013"
+               width="220"
+               height="210"
+               x="1560"
+               y="-207.63785"
+               rx="9.9999619"
+               ry="9.9999619" />
+            <text
+               xml:space="preserve"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               x="1570"
+               y="-187.63785"
+               id="text4015"
+               sodipodi:linespacing="125%"><tspan
+                 sodipodi:role="line"
+                 id="tspan4017"
+                 x="1570"
+                 y="-187.63785">AudioPlayer</tspan></text>
+          </g>
+          <g
+             id="g5667">
+            <rect
+               ry="9.9999619"
+               rx="9.9999619"
+               y="-177.63785"
+               x="1580"
+               height="170"
+               width="190"
+               id="rect4249"
+               style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+            <text
+               sodipodi:linespacing="125%"
+               id="text4019"
+               y="-157.63785"
+               x="1590"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               xml:space="preserve"><tspan
+                 y="-157.63785"
+                 x="1590"
+                 id="tspan4021"
+                 sodipodi:role="line">SLObjectItf</tspan></text>
+            <text
+               xml:space="preserve"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               x="1590"
+               y="-137.63785"
+               id="text4023"
+               sodipodi:linespacing="125%"><tspan
+                 sodipodi:role="line"
+                 id="tspan4025"
+                 x="1590"
+                 y="-137.63785">SLPlayItf</tspan></text>
+            <text
+               xml:space="preserve"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               x="1590"
+               y="-117.63786"
+               id="text4027"
+               sodipodi:linespacing="125%"><tspan
+                 sodipodi:role="line"
+                 id="tspan4029"
+                 x="1590"
+                 y="-117.63786">SLVolumeItf</tspan></text>
+            <text
+               xml:space="preserve"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               x="1590"
+               y="-97.637817"
+               id="text4035"
+               sodipodi:linespacing="125%"><tspan
+                 sodipodi:role="line"
+                 id="tspan4037"
+                 x="1590"
+                 y="-97.637817">SLAndroidSimpleBufferQueueItf</tspan></text>
+            <text
+               xml:space="preserve"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               x="1590"
+               y="-37.637886"
+               id="text3086"
+               sodipodi:linespacing="125%"><tspan
+                 sodipodi:role="line"
+                 id="tspan3088"
+                 x="1590"
+                 y="-37.637886">SLEqualizerItf</tspan></text>
+            <text
+               sodipodi:linespacing="125%"
+               id="text3098"
+               y="-77.637878"
+               x="1590"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               xml:space="preserve"><tspan
+                 y="-77.637878"
+                 x="1590"
+                 id="tspan3100"
+                 sodipodi:role="line">SLBassBoostItf</tspan></text>
+            <text
+               xml:space="preserve"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               x="1590"
+               y="-57.637878"
+               id="text3102"
+               sodipodi:linespacing="125%"><tspan
+                 sodipodi:role="line"
+                 id="tspan3104"
+                 x="1590"
+                 y="-57.637878">SLVirtualizerItf</tspan></text>
+            <text
+               sodipodi:linespacing="125%"
+               id="text4077"
+               y="-17.637886"
+               x="1590"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               xml:space="preserve"><tspan
+                 y="-17.637886"
+                 x="1590"
+                 id="tspan4079"
+                 sodipodi:role="line">CSLEffectSendItf</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6213">
+        <rect
+           ry="10.000008"
+           rx="10.000008"
+           y="272.36215"
+           x="-100"
+           height="40.000015"
+           width="180"
+           id="rect5470"
+           style="color:#000000;fill:#5d536c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="-90"
+           y="295.65222"
+           id="text4089"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan4091"
+             x="-90"
+             y="295.65222">OpenSLMediaPlayerContext</tspan></text>
+      </g>
+      <path
+         sodipodi:nodetypes="cccccccccccccccccccccccccccccc"
+         inkscape:connector-curvature="0"
+         id="path4127"
+         d="m 1690,-157.63932 0,10 -340,0 0,420 -390,0 0,60 -30,0 0,-10 -20,20 20,20 0,-10 30,0 0,80 -30,0 0,-10 -20,20 20,20 0,-10 50,0 0,-160 390,0 0.25,-219.96875 149.75,-0.0312 0,-20 -150,0 0,-180 320,0 0,10 20,-20 z"
+         style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <g
+         transform="translate(140,-60)"
+         id="g5754">
+        <rect
+           ry="9.9999962"
+           rx="10"
+           y="-237.63786"
+           x="920"
+           height="29.999992"
+           width="150"
+           id="rect4409"
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text4159"
+           y="-219.2863"
+           x="932.53027"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="-219.2863"
+             x="932.53027"
+             id="tspan4161"
+             sodipodi:role="line">StereoVolumeDataPipe</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g5807">
+        <path
+           sodipodi:nodetypes="cccccccc"
+           inkscape:connector-curvature="0"
+           id="path4163"
+           d="m 880,-197.63787 231.5018,0 -1.5018,-10 20,20 -20,20 1.5018,-10 -231.5018,0 z"
+           style="color:#000000;fill:#999999;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="954"
+           y="-183.63782"
+           id="text4165"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan4167"
+             x="954"
+             y="-183.63782">Lch, Rch volume</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6127">
+        <rect
+           ry="7.9286017"
+           rx="10"
+           y="792.36212"
+           x="520"
+           height="40"
+           width="260"
+           id="rect4187"
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="530"
+           y="815.71368"
+           id="text4189"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan4191"
+             x="530"
+             y="815.71368">EqualizerExtModule</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6132">
+        <rect
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect4193"
+           width="260"
+           height="40"
+           x="520"
+           y="732.36212"
+           rx="10"
+           ry="7.9286017" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text4195"
+           y="756.87091"
+           x="530"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="756.87091"
+             x="530"
+             id="tspan4197"
+             sodipodi:role="line">VirtualizerExtModule</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6137">
+        <rect
+           ry="7.9286017"
+           rx="10"
+           y="672.36212"
+           x="520"
+           height="40"
+           width="260"
+           id="rect4199"
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="530"
+           y="696.87091"
+           id="text4201"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan4203"
+             x="530"
+             y="696.87091">BassBoostExtModule</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6142">
+        <rect
+           ry="7.9286017"
+           rx="10"
+           y="612.36218"
+           x="520"
+           height="40"
+           width="260"
+           id="rect4243"
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text4207"
+           y="635.71375"
+           x="530"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="635.71375"
+             x="530"
+             id="tspan4209"
+             sodipodi:role="line">HQEqualizerExtModule</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6122">
+        <rect
+           ry="7.9286017"
+           rx="10"
+           y="852.36212"
+           x="520"
+           height="40"
+           width="260"
+           id="rect4211"
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="530"
+           y="876.87091"
+           id="text4213"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan4215"
+             x="530"
+             y="876.87091">PresetReverbExtModule</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6117">
+        <rect
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect4225"
+           width="260"
+           height="40"
+           x="520"
+           y="912.36212"
+           rx="10"
+           ry="7.9286017" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text4227"
+           y="936.87091"
+           x="530"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="936.87091"
+             x="530"
+             id="tspan4229"
+             sodipodi:role="line">EnvironmentalReverbExtModule</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6147">
+        <rect
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect4205"
+           width="260"
+           height="39.999939"
+           x="520"
+           y="552.36212"
+           rx="10"
+           ry="7.9286017" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="530"
+           y="575.71362"
+           id="text4245"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan4247"
+             x="530"
+             y="575.71362">PreAmpExtModule</tspan></text>
+      </g>
+      <g
+         transform="translate(0,-40)"
+         id="g6343">
+        <g
+           id="g6005"
+           transform="translate(140,-20)">
+          <rect
+             style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             id="rect4145"
+             width="530"
+             height="240.00012"
+             x="1230"
+             y="452.36206"
+             rx="10.000023"
+             ry="10.000023" />
+          <text
+             xml:space="preserve"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             x="1240"
+             y="472.36212"
+             id="text3154"
+             sodipodi:linespacing="125%"><tspan
+               sodipodi:role="line"
+               id="tspan3156"
+               x="1240"
+               y="472.36212">AudioSystem</tspan></text>
+        </g>
+        <g
+           id="g6048"
+           transform="translate(100,-20)">
+          <g
+             id="g6043">
+            <rect
+               ry="10"
+               rx="10"
+               y="572.36212"
+               x="1560"
+               height="110"
+               width="230"
+               id="rect4043"
+               style="color:#000000;fill:#d45500;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+            <text
+               sodipodi:linespacing="125%"
+               id="text3166"
+               y="592.36212"
+               x="1570"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               xml:space="preserve"><tspan
+                 y="592.36212"
+                 x="1570"
+                 id="tspan3168"
+                 sodipodi:role="line">OutputMix</tspan></text>
+          </g>
+          <g
+             id="g6034">
+            <rect
+               ry="9.9999619"
+               rx="9.9999619"
+               y="602.36212"
+               x="1580"
+               height="70"
+               width="200"
+               id="rect4253"
+               style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+            <text
+               sodipodi:linespacing="125%"
+               id="text4047"
+               y="622.36212"
+               x="1590"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               xml:space="preserve"><tspan
+                 y="622.36212"
+                 x="1590"
+                 id="tspan4049"
+                 sodipodi:role="line">SLObjectItf</tspan></text>
+            <text
+               xml:space="preserve"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               x="1590"
+               y="642.36212"
+               id="text4051"
+               sodipodi:linespacing="125%"><tspan
+                 sodipodi:role="line"
+                 id="tspan4053"
+                 x="1590"
+                 y="642.36212">SLPresetReverbItf</tspan></text>
+            <text
+               sodipodi:linespacing="125%"
+               id="text4055"
+               y="662.36212"
+               x="1590"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               xml:space="preserve"><tspan
+                 y="662.36212"
+                 x="1590"
+                 id="tspan4057"
+                 sodipodi:role="line">SLEnvironmentalReverbItf</tspan></text>
+          </g>
+        </g>
+        <g
+           id="g6000"
+           transform="translate(140,-20)">
+          <rect
+             style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             id="rect4255"
+             width="170"
+             height="29.999962"
+             x="1250"
+             y="482.36218"
+             rx="9.9999619"
+             ry="9.9999619" />
+          <text
+             sodipodi:linespacing="125%"
+             id="text4117"
+             y="502.36212"
+             x="1260"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             xml:space="preserve"><tspan
+               y="502.36212"
+               x="1260"
+               id="tspan4119"
+               sodipodi:role="line">AudioDataPipeManager</tspan></text>
+        </g>
+        <g
+           id="g6022"
+           transform="translate(100,-20)">
+          <g
+             id="g6017">
+            <rect
+               style="color:#000000;fill:#d45500;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+               id="rect4059"
+               width="200"
+               height="90.000038"
+               x="1340"
+               y="572.36212"
+               rx="10"
+               ry="10" />
+            <text
+               xml:space="preserve"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               x="1350"
+               y="592.36212"
+               id="text4061"
+               sodipodi:linespacing="125%"><tspan
+                 sodipodi:role="line"
+                 id="tspan4063"
+                 x="1350"
+                 y="592.36212">SLEngine</tspan></text>
+          </g>
+          <g
+             id="g6010">
+            <rect
+               style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+               id="rect4251"
+               width="170"
+               height="49.999916"
+               x="1360"
+               y="602.36212"
+               rx="9.9999619"
+               ry="9.9999619" />
+            <text
+               xml:space="preserve"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               x="1370"
+               y="622.36212"
+               id="text4065"
+               sodipodi:linespacing="125%"><tspan
+                 sodipodi:role="line"
+                 id="tspan4067"
+                 x="1370"
+                 y="622.36212">SLObjectItf</tspan></text>
+            <text
+               sodipodi:linespacing="125%"
+               id="text4069"
+               y="642.36212"
+               x="1370"
+               style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+               xml:space="preserve"><tspan
+                 y="642.36212"
+                 x="1370"
+                 id="tspan4071"
+                 sodipodi:role="line">SLEngineItf</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g5802">
+        <rect
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect4377"
+           width="150"
+           height="29.999992"
+           x="920"
+           y="-157.63785"
+           rx="10"
+           ry="9.9999962" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="936.25684"
+           y="-139.28629"
+           id="text3142"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan3144"
+             x="936.25684"
+             y="-139.28629">AudioSourceDataPipe</tspan></text>
+      </g>
+      <rect
+         ry="9.0742359"
+         rx="10"
+         y="-117.63786"
+         x="1420"
+         height="70"
+         width="160"
+         id="rect4470"
+         style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text4472"
+         y="-94.160316"
+         x="1431.8584"
+         style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#343434;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+         xml:space="preserve"><tspan
+           y="-94.160316"
+           x="1431.8584"
+           id="tspan4474"
+           sodipodi:role="line">S16 (prev. Lollipop) / </tspan><tspan
+           y="-79.160316"
+           x="1431.8584"
+           sodipodi:role="line"
+           id="tspan4927">Float32 (Lollipop or later),</tspan><tspan
+           y="-64.160316"
+           x="1431.8584"
+           sodipodi:role="line"
+           id="tspan4591">2 ch, System sample rate</tspan></text>
+      <g
+         transform="translate(140,-60)"
+         id="g5966">
+        <path
+           style="color:#000000;fill:#999999;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           d="m 880,232.36214 231.5018,0 -1.5018,-10 20,20 -20,20 1.5018,-10 -231.5018,0 z"
+           id="path4543"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="cccccccc" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text4545"
+           y="246.36221"
+           x="954"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="246.36221"
+             x="954"
+             id="tspan4547"
+             sodipodi:role="line">Preamp level</tspan></text>
+      </g>
+      <g
+         transform="translate(-40,-150)"
+         id="g4625">
+        <rect
+           ry="9.0742359"
+           rx="10"
+           y="2.3621421"
+           x="1110"
+           height="40"
+           width="130"
+           id="rect4627"
+           style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text4629"
+           y="18.152182"
+           x="1121.3896"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#343434;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="18.152182"
+             x="1121.3896"
+             id="tspan4631"
+             sodipodi:role="line">Float32, 2 ch,</tspan><tspan
+             y="33.152184"
+             x="1121.3896"
+             sodipodi:role="line"
+             id="tspan4633">System sample rate</tspan></text>
+      </g>
+      <path
+         style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         d="m 1000,-47.637855 250,-5e-6 0,-10 20,20 -20,20 0,-10 -250,5e-6 z"
+         id="path4639"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cccccccc" />
+      <g
+         transform="translate(140,-60)"
+         id="g5951">
+        <rect
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect4643"
+           width="520"
+           height="29.999992"
+           x="360"
+           y="112.36205"
+           rx="9.9999781"
+           ry="9.9999962" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="370"
+           y="132.36206"
+           id="text4645"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan4647"
+             x="370"
+             y="132.36206">AudioPlayer</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g5956">
+        <rect
+           ry="9.9999962"
+           rx="9.9999962"
+           y="162.36206"
+           x="575"
+           height="19.999992"
+           width="90"
+           id="rect4649"
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="615.04297"
+           y="173.04468"
+           id="text4651"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan4653"
+             x="615.04297"
+             y="173.04468">...</tspan></text>
+      </g>
+      <g
+         id="g6521">
+        <rect
+           style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect4655"
+           width="90"
+           height="19.999992"
+           x="1090"
+           y="52.362152"
+           rx="9.9999962"
+           ry="9.9999962" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text4657"
+           y="63.044769"
+           x="1130.043"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#343434;fill-opacity:1;fill-rule:nonzero;stroke:none;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="63.044769"
+             x="1130.043"
+             id="tspan4659"
+             sodipodi:role="line">...</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g5769">
+        <path
+           sodipodi:nodetypes="cccccccccc"
+           inkscape:connector-curvature="0"
+           id="path4549"
+           d="m 1160.0008,172.36214 209.9996,1e-4 0.037,9.7377 19.9626,-20.0374 -20.0374,-19.9625 0.037,10.2622 -190.4996,-9e-5 0.5,-270 -20,0 z"
+           style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <g
+           id="g4749"
+           transform="translate(215,-184.5)">
+          <path
+             transform="matrix(1.1666681,0,0,1.1666681,-159.16799,-521.35902)"
+             style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             d="m 955,496.04609 c 9.46775,0 17.14288,7.67513 17.14288,17.14288 0,9.46774 -7.67513,17.14287 -17.14288,17.14287 -9.46775,0 -17.14288,-7.67513 -17.14288,-17.14288 0,-9.46774 7.67513,-17.14287 17.14288,-17.14287 l 0,17.14287 z"
+             id="path4701" />
+          <g
+             transform="translate(0,-2.4999996)"
+             id="g4745">
+            <rect
+               style="color:#000000;fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+               id="rect4720"
+               width="20"
+               height="5"
+               x="945"
+               y="77.362144"
+               rx="0"
+               ry="0" />
+            <rect
+               ry="0"
+               rx="0"
+               transform="matrix(0,1,-1,0,0,0)"
+               y="-957.5"
+               x="69.862144"
+               height="5"
+               width="20"
+               id="rect4743"
+               style="color:#000000;fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          </g>
+        </g>
+        <g
+           transform="translate(215,-54.5)"
+           id="g4755">
+          <path
+             transform="matrix(1.1666681,0,0,1.1666681,-159.16799,-521.35902)"
+             style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             d="m 955,496.04609 c 9.46775,0 17.14288,7.67513 17.14288,17.14288 0,9.46774 -7.67513,17.14287 -17.14288,17.14287 -9.46775,0 -17.14288,-7.67513 -17.14288,-17.14288 0,-9.46774 7.67513,-17.14287 17.14288,-17.14287 l 0,17.14287 z"
+             id="path4757" />
+          <g
+             id="g4759"
+             transform="translate(0,-2.4999996)">
+            <rect
+               ry="0"
+               rx="0"
+               y="77.362144"
+               x="945"
+               height="5"
+               width="20"
+               id="rect4761"
+               style="color:#000000;fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+            <rect
+               style="color:#000000;fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+               id="rect4763"
+               width="20"
+               height="5"
+               x="69.862144"
+               y="-957.5"
+               transform="matrix(0,1,-1,0,0,0)"
+               rx="0"
+               ry="0" />
+          </g>
+        </g>
+        <g
+           id="g4765"
+           transform="translate(215,-5.5)">
+          <path
+             transform="matrix(1.1666681,0,0,1.1666681,-159.16799,-521.35902)"
+             style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             d="m 955,496.04609 c 9.46775,0 17.14288,7.67513 17.14288,17.14288 0,9.46774 -7.67513,17.14287 -17.14288,17.14287 -9.46775,0 -17.14288,-7.67513 -17.14288,-17.14288 0,-9.46774 7.67513,-17.14287 17.14288,-17.14287 l 0,17.14287 z"
+             id="path4767" />
+          <g
+             transform="translate(0,-2.4999996)"
+             id="g4769">
+            <rect
+               style="color:#000000;fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+               id="rect4771"
+               width="20"
+               height="5"
+               x="945"
+               y="77.362144"
+               rx="0"
+               ry="0" />
+            <rect
+               ry="0"
+               rx="0"
+               transform="matrix(0,1,-1,0,0,0)"
+               y="-957.5"
+               x="69.862144"
+               height="5"
+               width="20"
+               id="rect4773"
+               style="color:#000000;fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          </g>
+        </g>
+        <g
+           transform="translate(215,45)"
+           id="g4775">
+          <path
+             transform="matrix(1.1666681,0,0,1.1666681,-159.16799,-521.35902)"
+             style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             d="m 955,496.04609 c 9.46775,0 17.14288,7.67513 17.14288,17.14288 0,9.46774 -7.67513,17.14287 -17.14288,17.14287 -9.46775,0 -17.14288,-7.67513 -17.14288,-17.14288 0,-9.46774 7.67513,-17.14287 17.14288,-17.14287"
+             id="path4777" />
+          <g
+             id="g4779"
+             transform="translate(0,-2.4999996)">
+            <rect
+               ry="0"
+               rx="0"
+               y="77.362144"
+               x="945"
+               height="5"
+               width="20"
+               id="rect4781"
+               style="color:#000000;fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+            <rect
+               style="color:#000000;fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+               id="rect4783"
+               width="20"
+               height="5"
+               x="69.862144"
+               y="-957.5"
+               transform="matrix(0,1,-1,0,0,0)"
+               rx="0"
+               ry="0" />
+          </g>
+        </g>
+      </g>
+      <g
+         transform="translate(320,-200)"
+         style="opacity:0.3"
+         id="g4823">
+        <path
+           style="color:#000000;fill:url(#linearGradient4830);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           d="m 1050.265,312.36694 -0.265,19.9952 -19.9999,-0.004 0.2649,-19.9952 z"
+           id="path4787"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="ccccc" />
+        <path
+           sodipodi:nodetypes="ccccc"
+           inkscape:connector-curvature="0"
+           id="path4805"
+           d="m 1050.265,292.36014 -0.265,-19.998 -20,0 0.265,20.00199 z"
+           style="color:#000000;fill:url(#linearGradient4832);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      </g>
+      <g
+         transform="translate(80,-60)"
+         id="g5657">
+        <rect
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect4828"
+           width="150"
+           height="29.999992"
+           x="1020"
+           y="292.36215"
+           rx="10"
+           ry="9.9999962" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text4141"
+           y="312.36215"
+           x="1030"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="312.36215"
+             x="1030"
+             id="tspan4143"
+             sodipodi:role="line">AudioCaptureDataPipe</tspan></text>
+      </g>
+      <g
+         transform="translate(270,230)"
+         id="g4834">
+        <rect
+           ry="9.0742359"
+           rx="10"
+           y="2.3621421"
+           x="1110"
+           height="40"
+           width="130"
+           id="rect4836"
+           style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text4838"
+           y="18.152182"
+           x="1121.3896"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#343434;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="18.152182"
+             x="1121.3896"
+             id="tspan4840"
+             sodipodi:role="line">Float32, 2 ch,</tspan><tspan
+             y="33.152184"
+             x="1121.3896"
+             sodipodi:role="line"
+             id="tspan4842">System sample rate</tspan></text>
+      </g>
+      <g
+         transform="translate(280,-60)"
+         id="g4954">
+        <path
+           style="fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+           d="m 640,692.36218 120,0 0,-290.00004 700,0 0,-390"
+           id="path4891"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="ccccc" />
+        <path
+           sodipodi:type="star"
+           style="color:#000000;fill:#cccccc;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="path4893"
+           sodipodi:sides="3"
+           sodipodi:cx="1480"
+           sodipodi:cy="633.18896"
+           sodipodi:r1="15"
+           sodipodi:r2="7.5"
+           sodipodi:arg1="-1.5707963"
+           sodipodi:arg2="-0.52359878"
+           inkscape:flatsided="true"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
+           d="m 1480,618.18896 12.9904,22.50001 -25.9808,-1e-5 z"
+           transform="matrix(0.66666663,0,0,0.66666663,473.33339,-409.76381)"
+           inkscape:transform-center-y="-2.5000014" />
+        <path
+           sodipodi:nodetypes="ccc"
+           inkscape:connector-curvature="0"
+           id="path4897"
+           d="m 640,752.3621 120,0 0,-60"
+           style="fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+        <path
+           style="fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+           d="m 640,812.3621 120,0 0,-60"
+           id="path4899"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="ccc" />
+      </g>
+      <g
+         transform="translate(280,-60)"
+         id="g4960">
+        <path
+           sodipodi:nodetypes="ccccc"
+           inkscape:connector-curvature="0"
+           id="path4903"
+           d="m 640,872.3621 160,0 0,-119.99996 660,0 0,-60"
+           style="fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+        <path
+           inkscape:transform-center-y="-2.5000014"
+           transform="matrix(0.66666663,0,0,0.66666663,473.33339,270.23619)"
+           d="m 1480,618.18896 12.9904,22.50001 -25.9808,-1e-5 z"
+           inkscape:randomized="0"
+           inkscape:rounded="0"
+           inkscape:flatsided="true"
+           sodipodi:arg2="-0.52359878"
+           sodipodi:arg1="-1.5707963"
+           sodipodi:r2="7.5"
+           sodipodi:r1="15"
+           sodipodi:cy="633.18896"
+           sodipodi:cx="1480"
+           sodipodi:sides="3"
+           id="path4905"
+           style="color:#000000;fill:#cccccc;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           sodipodi:type="star" />
+        <path
+           style="fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+           d="m 640,932.3621 160,0 0,-60"
+           id="path4907"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="ccc" />
+      </g>
+      <g
+         transform="translate(280,-60)"
+         id="g4940">
+        <path
+           style="fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+           d="m 640,632.3621 100,0 0,-249.99996 560,0 0,-190"
+           id="path4909"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="ccccc" />
+        <path
+           inkscape:transform-center-y="-2.5000014"
+           transform="matrix(0.66666663,0,0,0.66666663,313.33339,-229.76381)"
+           d="m 1480,618.18896 12.9904,22.50001 -25.9808,-1e-5 z"
+           inkscape:randomized="0"
+           inkscape:rounded="0"
+           inkscape:flatsided="true"
+           sodipodi:arg2="-0.52359878"
+           sodipodi:arg1="-1.5707963"
+           sodipodi:r2="7.5"
+           sodipodi:r1="15"
+           sodipodi:cy="633.18896"
+           sodipodi:cx="1480"
+           sodipodi:sides="3"
+           id="path4919"
+           style="color:#000000;fill:#cccccc;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           sodipodi:type="star" />
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g5986">
+        <g
+           id="g5981">
+          <rect
+             ry="10.000023"
+             rx="10.000023"
+             y="452.36212"
+             x="940"
+             height="240.00003"
+             width="240"
+             id="rect4271"
+             style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          <text
+             sodipodi:linespacing="125%"
+             id="text4273"
+             y="471.45856"
+             x="950"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             xml:space="preserve"><tspan
+               y="471.45856"
+               x="950"
+               id="tspan4275"
+               sodipodi:role="line">OpenSLMediaPlayerInternalContext</tspan></text>
+        </g>
+        <g
+           id="g5971">
+          <rect
+             ry="9.9999619"
+             rx="9.9999619"
+             y="482.36221"
+             x="960"
+             height="29.999931"
+             width="210"
+             id="rect4965"
+             style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          <text
+             xml:space="preserve"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             x="970"
+             y="500.40906"
+             id="text4967"
+             sodipodi:linespacing="125%"><tspan
+               sodipodi:role="line"
+               id="tspan4969"
+               x="970"
+               y="500.40906">PreAmp</tspan></text>
+        </g>
+        <g
+           id="g5976">
+          <rect
+             style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             id="rect4971"
+             width="210"
+             height="30.000023"
+             x="960"
+             y="522.36212"
+             rx="9.9999619"
+             ry="9.9999619" />
+          <text
+             sodipodi:linespacing="125%"
+             id="text4973"
+             y="540.71368"
+             x="970"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             xml:space="preserve"><tspan
+               y="540.71368"
+               x="970"
+               id="tspan4975"
+               sodipodi:role="line">HQEqualizer</tspan></text>
+        </g>
+      </g>
+      <path
+         sodipodi:nodetypes="cccccccc"
+         inkscape:connector-curvature="0"
+         id="path5360"
+         d="m 1800,-57.637855 0,559.999995 10,0 -20,20 -20,-20 10,0 0,-559.999995 z"
+         style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <g
+         transform="translate(80,-60)"
+         id="g6096">
+        <rect
+           style="color:#000000;fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect5364"
+           width="100"
+           height="100"
+           x="1880"
+           y="572.36212"
+           rx="10"
+           ry="10" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="1890"
+           y="592.36212"
+           id="text5366"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan5368"
+             x="1890"
+             y="592.36212">HAL</tspan></text>
+      </g>
+      <path
+         style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         d="m 1890,552.36214 60,0 0,-10 20,20 -20,20 0,-10 -60,0 z"
+         id="path5362"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cccccccc" />
+      <path
+         sodipodi:nodetypes="ccc"
+         inkscape:connector-curvature="0"
+         d="m 490,152.36214 c -20,0 0,-230.000003 -20,-230.000003 20,0 0,-229.999987 20,-229.999987"
+         style="fill:none;stroke:#666666;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         id="path5394" />
+      <g
+         transform="translate(140,-60)"
+         id="g6288">
+        <rect
+           ry="10.000008"
+           rx="10.000008"
+           y="-37.637856"
+           x="100"
+           height="40.000031"
+           width="160"
+           id="rect5397"
+           style="color:#000000;fill:#6f916f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text3062"
+           y="-14.347801"
+           x="125.25879"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="-14.347801"
+             x="125.25879"
+             id="tspan3064"
+             sodipodi:role="line">OpenSLMediaPlayer</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6283">
+        <rect
+           style="color:#000000;fill:#5d536c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect5401"
+           width="160"
+           height="40.000031"
+           x="-100"
+           y="-37.637886"
+           rx="10.000008"
+           ry="10.000008" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="-74.741211"
+           y="-14.347832"
+           id="text3006"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan3008"
+             x="-74.741211"
+             y="-14.347832">OpenSLMediaPlayer</tspan></text>
+      </g>
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path5420"
+         d="m 400,-77.63786 70,0"
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path5422"
+         d="m 200,-77.637829 40,0"
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <g
+         transform="translate(140,-60)"
+         id="g6258">
+        <rect
+           ry="10.000023"
+           rx="10.000023"
+           y="672.36218"
+           x="-100"
+           height="40.000031"
+           width="180"
+           id="rect5472"
+           style="color:#000000;fill:#5d536c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text3042"
+           y="695.47058"
+           x="-90"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="695.47058"
+             x="-90"
+             id="tspan3044"
+             sodipodi:role="line">OpenSLBassBoost</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6208">
+        <rect
+           style="color:#000000;fill:#6f916f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect5474"
+           width="210"
+           height="40.000031"
+           x="120"
+           y="272.36215"
+           rx="10.000008"
+           ry="10.000008" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="130"
+           y="295.65219"
+           id="text3066"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan3068"
+             x="130"
+             y="295.65219">OpenSLMediaPlayerContext</tspan></text>
+      </g>
+      <g
+         transform="translate(0,-40)"
+         id="g6397">
+        <rect
+           ry="10.000008"
+           rx="10.000008"
+           y="652.36218"
+           x="260"
+           height="39.999962"
+           width="200"
+           id="rect5480"
+           style="color:#000000;fill:#6f916f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="270"
+           y="675.65222"
+           id="text4093"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan4095"
+             x="270"
+             y="675.65222">OpenSLMediaPlayerBassBoost</tspan></text>
+      </g>
+      <g
+         transform="translate(0,-40)"
+         id="g6392">
+        <rect
+           style="color:#000000;fill:#6f916f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect5486"
+           width="200"
+           height="40.000023"
+           x="260"
+           y="712.36212"
+           rx="10.000008"
+           ry="10.000008" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text4097"
+           y="735.65216"
+           x="270"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="735.65216"
+             x="270"
+             id="tspan4099"
+             sodipodi:role="line">OpenSLMediaPlayerVirtualizer</tspan></text>
+      </g>
+      <g
+         transform="translate(0,-40)"
+         id="g6387">
+        <rect
+           ry="10.000008"
+           rx="10.000008"
+           y="772.36212"
+           x="260"
+           height="40.000023"
+           width="200"
+           id="rect5488"
+           style="color:#000000;fill:#6f916f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="270"
+           y="795.65216"
+           id="text3118"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan3120"
+             x="270"
+             y="795.65216">OpenSLMediaPlayerEqualizer</tspan></text>
+      </g>
+      <g
+         transform="translate(0,-40)"
+         id="g6417">
+        <rect
+           style="color:#000000;fill:#6f916f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect5490"
+           width="200"
+           height="40.000023"
+           x="260"
+           y="412.36212"
+           rx="10.000008"
+           ry="10.000008" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text3126"
+           y="435.65216"
+           x="270"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="435.65216"
+             x="270"
+             id="tspan3128"
+             sodipodi:role="line">OpenSLMediaPlayerVisualizer</tspan></text>
+      </g>
+      <g
+         transform="translate(0,-40)"
+         id="g6382">
+        <rect
+           ry="10.000008"
+           rx="10.000008"
+           y="832.36212"
+           x="260"
+           height="40.000061"
+           width="200"
+           id="rect5492"
+           style="color:#000000;fill:#6f916f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="270"
+           y="855.65216"
+           id="text5494"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan5496"
+             x="270"
+             y="855.65216">OpenSLMediaPlayerPresetReverb</tspan></text>
+      </g>
+      <g
+         transform="translate(0,-40)"
+         id="g6377">
+        <rect
+           style="color:#000000;fill:#6f916f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect5498"
+           width="240"
+           height="40.000023"
+           x="260"
+           y="892.36212"
+           rx="10.000008"
+           ry="10.000008" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text5500"
+           y="915.65216"
+           x="270"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="915.65216"
+             x="270"
+             id="tspan5502"
+             sodipodi:role="line">OpenSLMediaPlayerEnvironmentalReverb</tspan></text>
+      </g>
+      <g
+         transform="translate(0,-40)"
+         id="g6407">
+        <rect
+           style="color:#000000;fill:#6f916f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect5504"
+           width="200"
+           height="40.000023"
+           x="260"
+           y="532.36212"
+           rx="10.000008"
+           ry="10.000008" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text5506"
+           y="555.65216"
+           x="270"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="555.65216"
+             x="270"
+             id="tspan5508"
+             sodipodi:role="line">OpenSLMediaPlayerPreAmp</tspan></text>
+      </g>
+      <g
+         transform="translate(0,-40)"
+         id="g6402">
+        <rect
+           ry="10.000008"
+           rx="10.000008"
+           y="592.36212"
+           x="260"
+           height="40.000023"
+           width="200"
+           id="rect5510"
+           style="color:#000000;fill:#6f916f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="270"
+           y="615.65216"
+           id="text5512"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan5514"
+             x="270"
+             y="615.65216">OpenSLMediaPlayerHQEqualizer</tspan></text>
+      </g>
+      <g
+         transform="translate(0,-40)"
+         id="g6412">
+        <rect
+           style="color:#000000;fill:#6f916f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect5516"
+           width="200"
+           height="40.000023"
+           x="260"
+           y="472.36212"
+           rx="10.000008"
+           ry="10.000008" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text5518"
+           y="495.65222"
+           x="270"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="495.65222"
+             x="270"
+             id="tspan5520"
+             sodipodi:role="line">OpenSLMediaPlayerHQVisualizer</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6263">
+        <rect
+           style="color:#000000;fill:#5d536c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect5522"
+           width="180"
+           height="40.000031"
+           x="-100"
+           y="732.36218"
+           rx="10.000023"
+           ry="10.000023" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="-90"
+           y="755.47052"
+           id="text5524"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan5526"
+             x="-90"
+             y="755.47052">OpenSLVirtualizer</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6268">
+        <rect
+           ry="10.000023"
+           rx="10.000023"
+           y="792.36212"
+           x="-100"
+           height="40.000031"
+           width="180"
+           id="rect5528"
+           style="color:#000000;fill:#5d536c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text5530"
+           y="815.47052"
+           x="-90"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="815.47052"
+             x="-90"
+             id="tspan5532"
+             sodipodi:role="line">OpenSLEqualizer</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6273">
+        <rect
+           style="color:#000000;fill:#5d536c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect5534"
+           width="180"
+           height="40.000031"
+           x="-100"
+           y="852.36212"
+           rx="10.000023"
+           ry="10.000023" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="-90"
+           y="875.47052"
+           id="text5536"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan5538"
+             x="-90"
+             y="875.47052">OpenSLPresetReverb</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6278">
+        <rect
+           ry="10.000023"
+           rx="10.000023"
+           y="912.36212"
+           x="-100"
+           height="40.000031"
+           width="180"
+           id="rect5540"
+           style="color:#000000;fill:#5d536c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text5542"
+           y="935.47052"
+           x="-90"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="935.47052"
+             x="-90"
+             id="tspan5544"
+             sodipodi:role="line">OpenSLEnvironmentalReverb</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6248">
+        <rect
+           style="color:#000000;fill:#5d536c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect5546"
+           width="180"
+           height="40.000031"
+           x="-100"
+           y="552.36212"
+           rx="10.000023"
+           ry="10.000023" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="-90"
+           y="575.47052"
+           id="text5548"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan5550"
+             x="-90"
+             y="575.47052">OpenSLPreAmp</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6238">
+        <rect
+           ry="10.000023"
+           rx="10.000023"
+           y="432.36212"
+           x="-100"
+           height="40.000031"
+           width="180"
+           id="rect5552"
+           style="color:#000000;fill:#5d536c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text5554"
+           y="455.47052"
+           x="-90"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="455.47052"
+             x="-90"
+             id="tspan5556"
+             sodipodi:role="line">OpenSLVisualizer</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6243">
+        <rect
+           style="color:#000000;fill:#5d536c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect5558"
+           width="180"
+           height="40.000031"
+           x="-100"
+           y="492.36212"
+           rx="10.000023"
+           ry="10.000023" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="-90"
+           y="515.47052"
+           id="text5560"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan5562"
+             x="-90"
+             y="515.47052">OpenSLHQVisualizer</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6253">
+        <rect
+           ry="10.000023"
+           rx="10.000023"
+           y="612.36212"
+           x="-100"
+           height="40.000031"
+           width="180"
+           id="rect5564"
+           style="color:#000000;fill:#5d536c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text5566"
+           y="635.47052"
+           x="-90"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="635.47052"
+             x="-90"
+             id="tspan5568"
+             sodipodi:role="line">OpenSLHQEqualizer</tspan></text>
+      </g>
+      <g
+         transform="translate(140,-60)"
+         id="g6228">
+        <g
+           id="g6223">
+          <rect
+             ry="10.000023"
+             rx="10.000023"
+             y="82.362122"
+             x="-100"
+             height="80.000031"
+             width="200"
+             id="rect5464"
+             style="color:#000000;fill:#5d536c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          <text
+             sodipodi:linespacing="125%"
+             id="text5466"
+             y="102.36215"
+             x="-90"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             xml:space="preserve"><tspan
+               y="102.36215"
+               x="-90"
+               id="tspan5468"
+               sodipodi:role="line">OpenSLMediaPlayerFactory</tspan></text>
+        </g>
+        <g
+           id="g6218">
+          <rect
+             ry="10.000008"
+             rx="10.000008"
+             y="112.36215"
+             x="-80"
+             height="40.000031"
+             width="170"
+             id="rect5570"
+             style="opacity:0.15;color:#000000;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          <text
+             xml:space="preserve"
+             style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+             x="-70"
+             y="135.65222"
+             id="text5572"
+             sodipodi:linespacing="125%"><tspan
+               sodipodi:role="line"
+               id="tspan5574"
+               x="-70"
+               y="135.65222">OpenSLMediaPlayerContext</tspan></text>
+        </g>
+      </g>
+      <path
+         style="fill:none;stroke:#666666;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:4, 4;stroke-dashoffset:0;marker-start:none"
+         d="m 140,212.36214 0,-120"
+         id="path5593"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cc" />
+      <path
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         d="m 220,232.36214 40,0"
+         id="path5595"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path5597"
+         d="m 220,632.36214 40,0"
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <path
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         d="m 220,692.36214 40,0"
+         id="path5599"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path5601"
+         d="m 220,752.36214 40,0"
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <path
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         d="m 220,392.36214 40,0"
+         id="path5603"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path5605"
+         d="m 220,812.36214 40,0"
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <path
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         d="m 220,872.36214 40,0"
+         id="path5607"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path5609"
+         d="m 220,512.36214 40,0"
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <path
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         d="m 220,572.36214 40,0"
+         id="path5611"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path5613"
+         d="m 220,452.3621 40,0"
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <path
+         sodipodi:nodetypes="cccc"
+         inkscape:connector-curvature="0"
+         id="path5617"
+         d="m 460,392.36214 140,0 0,-60 60,0"
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <path
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         d="m 460,452.36214 140,0 0,-20 60,0"
+         id="path5619"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cccc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path5621"
+         d="m 460,512.36214 200,0"
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <path
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         d="m 460,572.36214 200,0"
+         id="path5623"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path5625"
+         d="m 460,632.36214 200,0"
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <path
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         d="m 460,692.36214 200,0"
+         id="path5627"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path5629"
+         d="m 460,752.36214 200,0"
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <path
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         d="m 460,812.36214 200,0"
+         id="path5631"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path5633"
+         d="m 500,872.36214 160,0"
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <path
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         d="m 1320,512.36214 50,0"
+         id="path5635"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cc" />
+      <path
+         style="color:#000000;fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         d="m 980,392.36214 200,0"
+         id="path5655"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cc" />
+    </g>
+    <g
+       id="g6498"
+       transform="translate(0,-20)">
+      <rect
+         ry="0"
+         rx="0"
+         transform="translate(0,-435.82682)"
+         y="1148.189"
+         x="1800"
+         height="320"
+         width="220"
+         id="rect6472"
+         style="color:#000000;fill:#f9f9f9;fill-opacity:1;fill-rule:nonzero;stroke:#646464;stroke-width:0.5;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+      <g
+         id="g6325"
+         transform="translate(1920,-179.99998)">
+        <rect
+           style="color:#000000;fill:#5d536c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect6327"
+           width="180"
+           height="40.000031"
+           x="-100"
+           y="912.36212"
+           rx="10.000023"
+           ry="10.000023" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="-90"
+           y="935.47052"
+           id="text6329"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan6331"
+             x="-90"
+             y="935.47052">Java API class</tspan></text>
+      </g>
+      <g
+         transform="translate(1920,-119.99998)"
+         id="g6430">
+        <rect
+           ry="10.000023"
+           rx="10.000023"
+           y="912.36212"
+           x="-100"
+           height="40.000031"
+           width="180"
+           id="rect6432"
+           style="color:#000000;fill:#6f916f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text6434"
+           y="935.47052"
+           x="-90"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="935.47052"
+             x="-90"
+             id="tspan6436"
+             sodipodi:role="line">C++ Native API class</tspan></text>
+      </g>
+      <g
+         id="g6438"
+         transform="translate(1920,2.3261719e-5)">
+        <rect
+           style="color:#000000;fill:#d45500;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect6440"
+           width="180"
+           height="40.000031"
+           x="-100"
+           y="912.36212"
+           rx="10.000023"
+           ry="10.000023" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="-90"
+           y="935.47052"
+           id="text6442"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan6444"
+             x="-90"
+             y="935.47052">OpenSL ES object / interface</tspan></text>
+      </g>
+      <g
+         transform="translate(1920,60.000023)"
+         id="g6446">
+        <rect
+           ry="10.000023"
+           rx="10.000023"
+           y="912.36212"
+           x="-100"
+           height="40.000031"
+           width="180"
+           id="rect6448"
+           style="color:#000000;fill:#fac95f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text6450"
+           y="935.47052"
+           x="-90"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#343434;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           xml:space="preserve"><tspan
+             y="935.47052"
+             x="-90"
+             id="tspan6452"
+             sodipodi:role="line">Audio data flow / format</tspan></text>
+      </g>
+      <g
+         id="g6490"
+         transform="translate(1920,-59.99998)">
+        <rect
+           style="color:#000000;fill:#008080;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="rect6492"
+           width="180"
+           height="40.000031"
+           x="-100"
+           y="912.36212"
+           rx="10.000023"
+           ry="10.000023" />
+        <text
+           xml:space="preserve"
+           style="font-size:12px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto Medium"
+           x="-90"
+           y="935.47052"
+           id="text6494"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan6496"
+             x="-90"
+             y="935.47052">C++ implementation class</tspan></text>
+      </g>
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:24px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto"
+       x="46"
+       y="-347.63785"
+       id="text6942"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan6944"
+         x="46"
+         y="-347.63785">OpenSLMediaPlayer</tspan><tspan
+         sodipodi:role="line"
+         x="46"
+         y="-312.63785"
+         id="tspan6946">Class &amp; Data flow block diagram</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text6948"
+       y="972.36218"
+       x="46"
+       style="font-size:28px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Roboto;-inkscape-font-specification:Roboto"
+       xml:space="preserve"><tspan
+         id="tspan6952"
+         y="972.36218"
+         x="46"
+         sodipodi:role="line" /></text>
+  </g>
+</svg>
