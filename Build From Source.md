@@ -22,7 +22,7 @@ Open terminal and input the following commands.
 
 ```bash
 # clone repository
-git clone git@bitbucket.org:h6a_h4i/h6ah4i-android-openslmediaplayer.git
+git clone https://github.com/h6ah4i/android-openslmediaplayer.git
 cd h6ah4i-android-openslmediaplayer
 
 # clone submodules
