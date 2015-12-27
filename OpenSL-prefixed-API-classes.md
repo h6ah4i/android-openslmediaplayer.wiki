@@ -198,7 +198,7 @@ OpenSLHQEqualizer
 ---
 
 
-The OpenSLHQEqualizer class is 10 graphic equalizer class. This class implements IEqualizer as same as the OpenSLEqualizer class.
+The OpenSLHQEqualizer class is 10 bands graphic equalizer class. This class implements IEqualizer as same as the OpenSLEqualizer class.
 The `OPTION_USE_HQ_EQUALIZER` flag is required when creating OpenSLMediaPlayerContext object to instantiate this class.
 
 ### Limitations
