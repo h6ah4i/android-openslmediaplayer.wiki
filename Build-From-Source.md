@@ -101,6 +101,7 @@ bash
 
 - **Avoid deep path name place** or use **subst command**
     > Gnu make and compiler (maybe other mingw commands) affects MAX_PATH (=260 chars) limitation
+    >> SUBST X: C:\media\android-openslmediaplayer
 
 - **ADT is not recommended, please use Android Studio.**
     > I have tried to import and build with ADT on Windows, but I was not able to
