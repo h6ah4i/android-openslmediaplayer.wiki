@@ -33,7 +33,7 @@ git submodule update
 bash
 
 # download third party libraries
-./library/dep_libs/cxxdasp/android/dep_libs/download_dep_libs.sh
+./library/src/main/dep_libs/cxxdasp/android/dep_libs/download_dep_libs.sh
 ```
 
 
