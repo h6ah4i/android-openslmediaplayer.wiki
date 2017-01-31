@@ -96,7 +96,7 @@ bash
 **[IMPORTANT]** for Windows users
 ---
 
-- I recommend to use *[cmder (full version)](http://bliker.github.io/cmder/)* for terminal app and GNU make can be downloaded from *[here](http://www.equation.com/servlet/equation.cmd?fa=make).*
+- I recommend to use *[cmder (full version)](http://cmder.net/)* for terminal app and GNU make can be downloaded from *[here](http://www.equation.com/servlet/equation.cmd?fa=make).*
 (put make.exe into the cmder/bin directory)
 
 - **Avoid deep path name place** or use **subst command**
